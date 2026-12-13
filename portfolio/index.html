@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>CHOHYUN.OS — Not Just A Designer.</title>
+  <meta name="description" content="Creative designer EOM CHOHYUN — brand, interface and experimental work.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- 01 INTRO : BOOT -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <pre class="boot__log" id="bootLog"></pre>
+    <div class="boot__foot">
+      <div class="boot__name"><span>CHOHYUN</span><span class="boot__ext">.OS</span></div>
+      <div class="boot__side mono">
+        <span id="bootPct" class="boot__pct">000</span>
+        <span>CLICK TO SKIP</span>
+      </div>
+    </div>
+    <i class="boot__bar" id="bootBar"></i>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"><span class="cursor__label"></span></span>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <a class="hdr__logo" href="#top" aria-label="CHOHYUN.OS home">CHOHYUN<span>.OS</span></a>
+    <nav class="hdr__nav mono" aria-label="Primary">
+      <a href="#about"><span class="n">01</span><span class="t">About</span></a>
+      <a href="#capabilities"><span class="n">02</span><span class="t">Capabilities</span></a>
+      <a href="#work"><span class="n">03</span><span class="t">Work</span></a>
+      <a href="#contact"><span class="n">04</span><span class="t">Contact</span></a>
+    </nav>
+    <div class="hdr__right mono">
+      <span class="hdr__status"><i></i><span id="status"></span></span>
+      <span id="clock" class="hdr__clock">SEOUL --:--:--</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 02 HERO -->
+    <section class="hero" id="top">
+      <canvas class="metal" id="metal" aria-hidden="true"></canvas>
+      <div class="orb-fallback" aria-hidden="true"></div>
+
+      <div class="hero__meta mono">
+        <span>(©) EOM CHOHYUN</span>
+        <span>Creative Designer<br>Brand · Interface · Experiment</span>
+        <span>Portfolio<br>2026 — 27</span>
+      </div>
+
+      <h1 class="hero__title" aria-label="Not just a designer." data-fit=".985">
+        <span class="line"><span>NOT JUST</span></span>
+        <span class="line line--r"><span><i class="hero__tag mono">(SYS.01)</i>A DESIGNER<em>.</em></span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="hero__lead">디자인으로 생각하고, 코드로 만들고, 실험으로 증명합니다.<br><span>A creative operating system for brands, interfaces &amp; experiments.</span></p>
+        <a class="cue mono" href="#about">Scroll<i></i></a>
+        <span class="mono hero__coord">37.5665° N<br>126.9780° E</span>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true"><div class="band__track" id="band"></div></div>
+
+    <!-- 03 ABOUT -->
+    <section class="sec about" id="about">
+      <header class="sec-head mono" data-reveal><span>(01)</span><span>About / Identity</span><span>SYS.PROFILE</span></header>
+      <div class="about__grid">
+        <figure class="about__portrait" data-reveal><div class="about__media" data-speed=".06" id="portrait"></div></figure>
+        <div class="about__body">
+          <p class="statement" id="statement"></p>
+          <div class="about__ko" id="aboutKo" data-reveal></div>
+          <dl class="spec" id="spec" data-reveal></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CAPABILITIES -->
+    <section class="sec caps" id="capabilities">
+      <header class="sec-head mono" data-reveal><span>(02)</span><span>Capabilities / Modes</span><span>04 PROCESSES</span></header>
+      <h2 class="caps__intro reveal-lines">
+        <span class="line"><span>FOUR MODES.</span></span>
+        <span class="line"><span><em>ONE</em> SYSTEM.</span></span>
+      </h2>
+      <ol class="caps__list" id="caps"></ol>
+    </section>
+
+    <!-- 05 PROJECTS -->
+    <section class="sec work" id="work">
+      <header class="sec-head mono" data-reveal><span>(03)</span><span>Selected Work / Index</span><span id="workCount">00 FILES</span></header>
+      <h2 class="work__title reveal-lines">
+        <span class="line"><span>SELECTED</span></span>
+        <span class="line line--i"><span>WORK<sup class="mono" id="workSup"></sup></span></span>
+      </h2>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <!-- 06 CONTACT -->
+    <section class="sec contact" id="contact">
+      <header class="sec-head mono" data-reveal><span>(04)</span><span>Contact / Open Channel</span><span id="avail"></span></header>
+      <h2 class="contact__title reveal-lines" data-fit=".98">
+        <span class="line"><span>LET'S</span></span>
+        <span class="line line--i"><span>CREATE</span></span>
+        <span class="line line--r"><span>SOMETHING<em>.</em></span></span>
+      </h2>
+      <div class="contact__row">
+        <div class="contact__mailwrap" data-reveal>
+          <span class="mono">Start a project —</span>
+          <a class="contact__mail" id="mail" data-magnetic data-cursor="SAY HI"></a>
+        </div>
+        <ul class="contact__links mono" id="links" data-reveal></ul>
+      </div>
+      <footer class="foot mono">
+        <span id="copy"></span>
+        <span>Designed &amp; built by hand. No templates.</span>
+        <a href="#top" class="foot__top" data-magnetic>Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <!-- PROJECT DETAIL -->
+  <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" inert>
+    <div class="case__scroll" id="caseScroll">
+      <div class="case__bar mono">
+        <span id="caseIdx">CASE</span>
+        <button class="case__close" id="caseClose" type="button" data-cursor="CLOSE">Close ✕</button>
+      </div>
+      <article id="caseContent"></article>
+    </div>
+  </div>
+
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/metal.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
