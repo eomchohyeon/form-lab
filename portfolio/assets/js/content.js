@@ -13,7 +13,7 @@ window.SITE = {
     status: 'Available 2027',
     links: [
       { label: 'GitHub', url: 'https://github.com/eomchohyeon' },
-      { label: 'Form Labs', url: '../index.html' }
+      { label: 'Form Labs', url: 'https://eomchohyeon.github.io/form-lab/' }
     ]
   },
 
@@ -242,24 +242,24 @@ window.SITE = {
           name: 'BRAND LAB',
           subject: 'Brand Identity Research',
           text: '브랜드의 성격을 시료로 넣고 반응시켜, 이름·컬러·형태가 결합된 아이덴티티를 추출하는 실험실.',
-          url: '../brand-lab.html'
+          url: 'https://eomchohyeon.github.io/form-lab/brand-lab.html'
         },
         {
           code: 'LAB / 002',
           name: 'SIGN LAB',
           subject: 'Signature & Vector Research',
           text: '이름을 입력하면 나만의 서명과 벡터 사인을 연구·생성하는 실험실.',
-          url: '../sign-lab.html'
+          url: 'https://eomchohyeon.github.io/form-lab/sign-lab.html'
         },
         {
           code: 'LAB / 003',
           name: 'MBTI LAB',
           subject: 'Human Reaction Research',
           text: '두 사람의 MBTI 선호 지표를 혼합해 관계의 화학 반응을 시각화하는 창작 실험실.',
-          url: '../chemistry-lab.html'
+          url: 'https://eomchohyeon.github.io/form-lab/chemistry-lab.html'
         }
       ],
-      link: '../index.html',
+      link: 'https://eomchohyeon.github.io/form-lab/',
       linkLabel: 'Enter FORM LABS ↗'
     }
   ]
